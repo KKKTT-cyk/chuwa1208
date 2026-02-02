@@ -1,0 +1,29 @@
+# ===== Maven / Gradle build =====
+target/
+build/
+out/
+
+# ===== IntelliJ IDEA =====
+.idea/
+*.iml
+
+# ===== Eclipse =====
+.classpath
+.project
+.settings/
+
+# ===== OS =====
+.DS_Store
+
+# ===== Logs =====
+*.log
+
+# ===== Temp =====
+tmp/
+
+# ===== Secrets  =====
+# Uncomment if NOT required by homework
+ *.jks
+ *.p12
+ *.keystore
+ application-local.properties
